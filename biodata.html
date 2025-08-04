@@ -1,0 +1,74 @@
+x<!DOCTYPE html>
+<html>
+<head>
+    <title>My Bio Data</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        h1 { margin-bottom: 10px; }
+        fieldset { margin-bottom: 18px; border: 1px solid #999; padding: 15px; }
+        legend { font-weight: bold; }
+        label { display: inline-block; width: 90px; margin-bottom: 6px; }
+        .row { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>My Bio Data</h1>
+
+    <fieldset>
+        <legend>Personal Information</legend>
+        <div class="row">
+            <label for="first_name">FirstName:</label>
+            <input type="text" id="first_name" placeholder="First Name">
+            <label for="last_name" style="width:auto;">LastName:</label>
+            <input type="text" id="last_name" placeholder="Last Name">
+        </div>
+        <div class="row">
+            <label>Male:</label>
+            <input type="radio" name="gender" id="male">
+            <label for="male" style="width:auto;">Male</label>
+            <input type="radio" name="gender" id="female">
+            <label for="female" style="width:auto;">Female</label>
+            <input type="radio" name="gender" id="other">
+            <label for="other" style="width:auto;">Other</label>
+        </div>
+        <div class="row">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob">
+        </div>
+        <div class="row">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter Your Email">
+        </div>
+        <div class="row">
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" placeholder="+91">
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Education</legend>
+        <div class="row">
+            <label for="school">School Name:</label>
+            <input type="text" id="school" placeholder="School Name">
+        </div>
+        <div class="row">
+            <label for="class">Class:</label>
+            <input type="text" id="class" placeholder="Enter Class">
+        </div>
+        <div class="row">
+            <label for="stream">Stream:</label>
+            <select id="stream">
+                <option>Science</option>
+                <option>Commerce</option>
+                <option>Arts</option>
+            </select>
+        </div>
+        <div class="row">
+            <label for="marksheet">Marksheet:</label>
+            <input type="file" id="marksheet">
+        </div>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+</body>
+</html>
